@@ -1,0 +1,19 @@
+{
+  "name": "@ai-native-solutions/groundlevel-worker-api",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "HTTP API proxy for groundlevel-worker · Cloudflare Worker REST API for GroundLevel SDK · POST /case-search /weave /risk /draft /compliance-audit · OpenAPI 3.1 · self-host in 5 min",
+  "main": "./server.mjs",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "dependencies": {},
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sjgant80-hub/groundlevel-worker-api.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
